@@ -1,5 +1,5 @@
 * Clients
-* * Intake
+ * Intake
 *** Orientation information
 **** Pre-assessment
 **** barriers
